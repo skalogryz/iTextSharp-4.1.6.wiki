@@ -1,7 +1,7 @@
 The following changes are introduced into iTextSharp:
 
 ===Column Balances===
-For Multicolumn text added a new property: '''BalanceContent'''.
+(May 2020) For Multicolumn text added a new property: '''BalanceContent'''.
 
 If set to true (and desiredHeight==AUTOMATIC), the height of the columns will be determined by the minimal height that is needed to fit the content of all columns (of Multicolumn).
 
