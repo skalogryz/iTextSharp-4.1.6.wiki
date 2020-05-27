@@ -1,0 +1,2 @@
+The following changes are introduced into iTextSharp
+
