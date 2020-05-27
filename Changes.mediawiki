@@ -1,2 +1,18 @@
-The following changes are introduced into iTextSharp
+The following changes are introduced into iTextSharp:
 
+===Column Balances===
+For Multicolumn text added a new property: '''BalanceContent'''.
+
+If set to true (and desiredHeight==AUTOMATIC), the height of the columns will be determined by the minimal height that is needed to fit the content of all columns (of Multicolumn).
+
+Hence the content will be "balanced". 
+
+The reminder of the text can resume on the same page. 
+
+===Word Justify===
+(May 2020) added JUSTIFY_WORDS that allow to use whie-spaces between words for the justification (instead of character space for the regular justification)
+
+===Line Height by Content===
+(Apr 2020) Added the determination of the line height by the actual fonts used in the line. (prior to that, it would simply go by the font height of the first chunk encountered).
+
+'''todo''': need to set the height based on the actual glyph height. 
